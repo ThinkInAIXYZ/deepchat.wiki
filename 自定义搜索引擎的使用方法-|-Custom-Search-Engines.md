@@ -73,7 +73,5 @@ In the search URL field, you can enter:
 
 This allows you to customize DuckDuckGo searches.
 
----
 
-The following `<url-content>` tags contain specific information about the links mentioned above:
 
