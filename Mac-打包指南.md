@@ -34,7 +34,7 @@ xcrun notarytool store-credentials 'DeepChat' --apple-id '账号邮箱' --team-i
 rm -rf node_modules
 npm i 
 npm install --cpu=arm64 --os=darwin sharp
-installRuntime:mac:arm64
+npm run installRuntime:mac:arm64
 npm run build:mac:arm64
 ```
 
@@ -52,7 +52,7 @@ npm run build:mac:arm64
 rm -rf node_modules
 npm i 
 npm install --cpu=x64 --os=darwin sharp
-installRuntime:mac:x64
+npm run installRuntime:mac:x64
 npm run build:mac:x64
 ```
 
