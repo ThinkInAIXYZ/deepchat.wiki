@@ -44,5 +44,9 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 此处的 `/Users/abc` 就是允许这个文件服务访问的目录, 而最下方则有设置读写权限的地方，如果你需要写入文件，你就需要开启写入权限（或者直接设置成全部）
 <img width="523" alt="image" src="https://github.com/user-attachments/assets/e3512782-249b-4d73-8287-62bf7a5a496e" />
 
+如果配置都正确，就可以保存后点击启动，服务会变成运行中，此时回到聊天界面，你就会发现 MCP 按钮已经点亮。并且告诉你目前有多少个工具可以给模型使用了
+<img width="1136" alt="image" src="https://github.com/user-attachments/assets/d44a9d22-325f-4294-95e3-c345f45e880a" />
 
+之后，你就可以和模型讨论你允许他访问的文件目录下面的文件和文件夹信息，甚至可以让他进行整理等复杂的操作了
+<img width="931" alt="image" src="https://github.com/user-attachments/assets/8cb16279-361e-4090-b954-57ca8031369c" />
 
