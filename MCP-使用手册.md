@@ -50,3 +50,28 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 之后，你就可以和模型讨论你允许他访问的文件目录下面的文件和文件夹信息，甚至可以让他进行整理等复杂的操作了
 <img width="931" alt="image" src="https://github.com/user-attachments/assets/8cb16279-361e-4090-b954-57ca8031369c" />
 
+## 添加一个新的 MCP
+
+比如你在 [MCP Server 大全](https://github.com/modelcontextprotocol/servers)](https://github.com/modelcontextprotocol/servers) 找到了一个你想用的服务，一般对方文档里面会提供如下的配置范例：
+
+```
+{
+  "mcpServers": {
+    "everything": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-everything"
+      ]
+    }
+  }
+}
+```
+你只需要把这一段 JSON 中需要你填入的参数按照对方的文档修改完成后，贴入到这里，然后点击 **解析并继续** 
+<img width="1136" alt="image" src="https://github.com/user-attachments/assets/ccd87f8b-9ace-474f-addd-2e9e9414ac06" />
+选择一个喜欢的图标，权限设置正确（一般如果没有文件读写的服务就给全部就行）点击提交
+<img width="1136" alt="image" src="https://github.com/user-attachments/assets/44e90465-a279-4fbb-af90-94c017a08a2b" />
+你的服务就添加好了，然后点击启动就可以了（由于需要从网络拉取服务，如果第一次没有成功启动，可以再点击一次重新拉取）
+<img width="734" alt="image" src="https://github.com/user-attachments/assets/c3ebec87-0af6-4c7e-8471-fde454fd8a79" />
+
+
