@@ -1,6 +1,9 @@
 ## 准备
 首先，如果你需要对程序进行公证，请你先配置好苹果的 App 专属密码和公证环境，核心命令如下：
 
+```
+xcrun notarytool store-credentials 'DeepChat' --apple-id '账号邮箱' --team-id 团队id --password 'app密码，去苹果个人中心可以生成一个'
+```
 ## 环境变量解释
 | 参数                   | 说明                                                                                             |
 | ---------------------- | ------------------------------------------------------------------------------------------------ |
@@ -12,9 +15,6 @@
 | npm_config_platform    | 交叉编译打包用 [文档](https://www.electronjs.org/docs/latest/tutorial/using-native-node-modules) |
 
 
-```
-xcrun notarytool store-credentials 'DeepChat' --apple-id '账号邮箱' --team-id 团队id --password 'app密码，去苹果个人中心可以生成一个'
-```
 这部分如果你无法理解，请查阅此篇[教程](https://juejin.cn/post/7296286286155300883)
 
 ## 环境变量准备
