@@ -150,14 +150,29 @@ The MCP configuration JSON should contain the following structure:
 }
 ```
 
+## 如何生成安装 code 参数(How to Generate MCPConfig code params)
 
-## STDIO 安装样例
+```javascript
+import { encode } from 'js-base64';
+
+const config = {
+  "mcpServers": {
+    "browser-use-mcp-server": {
+      "url": "http://localhost:8000/sse"
+    }
+  }
+}
+const code =encode(JSON.stringify(config))
+
+```
+
+## STDIO 安装样例 (Stdio Example)
 
 ```
 deepchat://mcp/install?code=eyJtY3BTZXJ2ZXJzIjp7ImZpbGVzeXN0ZW0iOnsiY29tbWFuZCI6Im1jcC1maWxlc3lzdGVtLXNlcnZlciIsImFyZ3MiOlsiL1VzZXJzL3VzZXJuYW1lL0Rlc2t0b3AiXX19fQ==
 ```
 
-## SSE 安装样例
+## SSE 安装样例 (SSE Example)
 
 ```
 deepchat://mcp/install?code=eyJtY3BTZXJ2ZXJzIjp7ImJyb3dzZXItdXNlLW1jcC1zZXJ2ZXIiOnsidXJsIjoiaHR0cDovL2xvY2FsaG9zdDo4MDAwL3NzZSJ9fX0=
