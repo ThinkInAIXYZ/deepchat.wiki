@@ -66,14 +66,14 @@ Use this deeplink to install Model Control Protocol (MCP) service configuration.
 ### URL格式 / URL Format
 
 ```
-deepchat://mcp/install?mcpConfig={base64(jsonConfig)}
+deepchat://mcp/install?code={base64(jsonConfig)}
 ```
 
 ### 参数说明 / Parameters
 
 | 参数名 / Parameter | 类型 / Type   | 必填 / Required | 说明 / Description                                                                                 |
 | ------------------ | ------------- | --------------- | -------------------------------------------------------------------------------------------------- |
-| mcpConfig          | string (JSON) | 是 / Yes        | MCP服务配置的JSON字符串（需Base64编码）/ JSON string of MCP service configuration (Base64 encoded) |
+| code          | string (JSON) | 是 / Yes        | MCP服务配置的JSON字符串（需Base64编码）/ JSON string of MCP service configuration (Base64 encoded) |
 
 ### 行为 / Behavior
 
@@ -153,7 +153,7 @@ The MCP configuration JSON should contain the following structure:
 
 ## STDIO 安装样例
 
-deepchat://mcp/install?mcpConfig=code=ewogICJtY3BTZXJ2ZXJzIjogewogICAgImZpbGVzeXN0ZW0iOiB7CiAgICAgICJjb21tYW5kIjogIm1jcC1maWxlc3lzdGVtLXNlcnZlciIsCiAgICAgICJhcmdzIjogWwogICAgICAgICIvVXNlcnMvdXNlcm5hbWUvRGVza3RvcCIsCiAgICAgIF0KICAgIH0KICB9Cn0=
+deepchat://mcp/install?code=ewogICJtY3BTZXJ2ZXJzIjogewogICAgImZpbGVzeXN0ZW0iOiB7CiAgICAgICJjb21tYW5kIjogIm1jcC1maWxlc3lzdGVtLXNlcnZlciIsCiAgICAgICJhcmdzIjogWwogICAgICAgICIvVXNlcnMvdXNlcm5hbWUvRGVza3RvcCIsCiAgICAgIF0KICAgIH0KICB9Cn0=
 
 ## SSE 安装样例
-deepchat://mcp/install?mcpConfig=code=ewogICJtY3BTZXJ2ZXJzIjogewogICAgImJyb3dzZXItdXNlLW1jcC1zZXJ2ZXIiOiB7CiAgICAgICJ1cmwiOiAiaHR0cDovL2xvY2FsaG9zdDo4MDAwL3NzZSIKICAgIH0KICB9Cn0=
+deepchat://mcp/install?code=ewogICJtY3BTZXJ2ZXJzIjogewogICAgImJyb3dzZXItdXNlLW1jcC1zZXJ2ZXIiOiB7CiAgICAgICJ1cmwiOiAiaHR0cDovL2xvY2FsaG9zdDo4MDAwL3NzZSIKICAgIH0KICB9Cn0=
