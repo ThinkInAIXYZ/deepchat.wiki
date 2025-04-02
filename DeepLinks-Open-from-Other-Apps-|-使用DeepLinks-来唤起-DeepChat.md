@@ -150,3 +150,4 @@ The MCP configuration JSON should contain the following structure:
 }
 ```
 
+[点我试试安装一个SSE](deepchat://mcp/install?mcpConfig=code=ewogICJtY3BTZXJ2ZXJzIjogewogICAgImZpbGVzeXN0ZW0iOiB7CiAgICAgICJjb21tYW5kIjogIm1jcC1maWxlc3lzdGVtLXNlcnZlciIsCiAgICAgICJhcmdzIjogWwogICAgICAgICIvVXNlcnMvdXNlcm5hbWUvRGVza3RvcCIsCiAgICAgIF0KICAgIH0KICB9Cn0=)
