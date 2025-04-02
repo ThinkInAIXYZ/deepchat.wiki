@@ -171,14 +171,19 @@ const code =encode(JSON.stringify(config))
 deepchat://start?msg=%E5%A4%A9%E6%B0%94%E4%B8%8D%E9%94%99&system=%E4%BD%A0%E6%98%AF%E4%B8%80%E4%B8%AA%E9%A2%84%E6%8A%A5%E5%91%98%2C%E8%AF%B7%E4%BD%A0%E7%A4%BC%E8%B2%8C%E8%80%8C%E4%B8%93%E4%B8%9A%E5%9B%9E%E7%AD%94%E7%94%A8%E6%88%B7%E9%97%AE%E9%A2%98&model=deepseek-chat
 ```
 
+<img width="1136" alt="image" src="https://github.com/user-attachments/assets/483d96e2-0dda-4b6f-a448-2121e5da238f" />
+
 ## STDIO 安装样例 (Stdio Example)
 
 ```
 deepchat://mcp/install?code=eyJtY3BTZXJ2ZXJzIjp7ImZpbGVzeXN0ZW0iOnsiY29tbWFuZCI6Im1jcC1maWxlc3lzdGVtLXNlcnZlciIsImFyZ3MiOlsiL1VzZXJzL3VzZXJuYW1lL0Rlc2t0b3AiXX19fQ==
 ```
+<img width="1136" alt="image" src="https://github.com/user-attachments/assets/fe3be356-34c5-4db2-ba58-a67568a7cbe3" />
+
 
 ## SSE 安装样例 (SSE Example)
 
 ```
 deepchat://mcp/install?code=eyJtY3BTZXJ2ZXJzIjp7ImJyb3dzZXItdXNlLW1jcC1zZXJ2ZXIiOnsidXJsIjoiaHR0cDovL2xvY2FsaG9zdDo4MDAwL3NzZSJ9fX0=
 ```
+<img width="1136" alt="image" src="https://github.com/user-attachments/assets/e01f2aa1-678e-40a4-ba55-6b3b69695e14" />
