@@ -150,4 +150,10 @@ The MCP configuration JSON should contain the following structure:
 }
 ```
 
-![点我试试安装一个SSE](deepchat://mcp/install?mcpConfig=code=ewogICJtY3BTZXJ2ZXJzIjogewogICAgImZpbGVzeXN0ZW0iOiB7CiAgICAgICJjb21tYW5kIjogIm1jcC1maWxlc3lzdGVtLXNlcnZlciIsCiAgICAgICJhcmdzIjogWwogICAgICAgICIvVXNlcnMvdXNlcm5hbWUvRGVza3RvcCIsCiAgICAgIF0KICAgIH0KICB9Cn0=)
+
+## STDIO 安装样例
+
+deepchat://mcp/install?mcpConfig=code=ewogICJtY3BTZXJ2ZXJzIjogewogICAgImZpbGVzeXN0ZW0iOiB7CiAgICAgICJjb21tYW5kIjogIm1jcC1maWxlc3lzdGVtLXNlcnZlciIsCiAgICAgICJhcmdzIjogWwogICAgICAgICIvVXNlcnMvdXNlcm5hbWUvRGVza3RvcCIsCiAgICAgIF0KICAgIH0KICB9Cn0=
+
+## SSE 安装样例
+deepchat://mcp/install?mcpConfig=code=ewogICJtY3BTZXJ2ZXJzIjogewogICAgImJyb3dzZXItdXNlLW1jcC1zZXJ2ZXIiOiB7CiAgICAgICJ1cmwiOiAiaHR0cDovL2xvY2FsaG9zdDo4MDAwL3NzZSIKICAgIH0KICB9Cn0=
