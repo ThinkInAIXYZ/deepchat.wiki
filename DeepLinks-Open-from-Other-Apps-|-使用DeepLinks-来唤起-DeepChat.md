@@ -66,7 +66,7 @@ Use this deeplink to install Model Control Protocol (MCP) service configuration.
 ### URL格式 / URL Format
 
 ```
-deepchat://mcp/install?code={base64(jsonConfig)}
+deepchat://mcp/install?code={base64Encode(JSON.stringify(jsonConfig))}
 ```
 
 ### 参数说明 / Parameters
@@ -153,7 +153,7 @@ The MCP configuration JSON should contain the following structure:
 
 ## STDIO 安装样例
 
-deepchat://mcp/install?code=ewogICJtY3BTZXJ2ZXJzIjogewogICAgImZpbGVzeXN0ZW0iOiB7CiAgICAgICJjb21tYW5kIjogIm1jcC1maWxlc3lzdGVtLXNlcnZlciIsCiAgICAgICJhcmdzIjogWwogICAgICAgICIvVXNlcnMvdXNlcm5hbWUvRGVza3RvcCIsCiAgICAgIF0KICAgIH0KICB9Cn0=
+deepchat://mcp/install?code=eyJtY3BTZXJ2ZXJzIjp7ImZpbGVzeXN0ZW0iOnsiY29tbWFuZCI6Im1jcC1maWxlc3lzdGVtLXNlcnZlciIsImFyZ3MiOlsiL1VzZXJzL3VzZXJuYW1lL0Rlc2t0b3AiXX19fQ==
 
 ## SSE 安装样例
-deepchat://mcp/install?code=ewogICJtY3BTZXJ2ZXJzIjogewogICAgImJyb3dzZXItdXNlLW1jcC1zZXJ2ZXIiOiB7CiAgICAgICJ1cmwiOiAiaHR0cDovL2xvY2FsaG9zdDo4MDAwL3NzZSIKICAgIH0KICB9Cn0=
+deepchat://mcp/install?code=eyJtY3BTZXJ2ZXJzIjp7ImJyb3dzZXItdXNlLW1jcC1zZXJ2ZXIiOnsidXJsIjoiaHR0cDovL2xvY2FsaG9zdDo4MDAwL3NzZSJ9fX0=
