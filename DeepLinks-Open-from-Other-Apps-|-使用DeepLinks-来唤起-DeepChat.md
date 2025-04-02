@@ -73,7 +73,7 @@ deepchat://mcp/install?code={base64Encode(JSON.stringify(jsonConfig))}
 
 | 参数名 / Parameter | 类型 / Type   | 必填 / Required | 说明 / Description                                                                                 |
 | ------------------ | ------------- | --------------- | -------------------------------------------------------------------------------------------------- |
-| code          | string (JSON) | 是 / Yes        | MCP服务配置的JSON字符串（需Base64编码）/ JSON string of MCP service configuration (Base64 encoded) |
+| code               | string (JSON) | 是 / Yes        | MCP服务配置的JSON字符串（需Base64编码）/ JSON string of MCP service configuration (Base64 encoded) |
 
 ### 行为 / Behavior
 
@@ -153,7 +153,12 @@ The MCP configuration JSON should contain the following structure:
 
 ## STDIO 安装样例
 
+```
 deepchat://mcp/install?code=eyJtY3BTZXJ2ZXJzIjp7ImZpbGVzeXN0ZW0iOnsiY29tbWFuZCI6Im1jcC1maWxlc3lzdGVtLXNlcnZlciIsImFyZ3MiOlsiL1VzZXJzL3VzZXJuYW1lL0Rlc2t0b3AiXX19fQ==
+```
 
 ## SSE 安装样例
+
+```
 deepchat://mcp/install?code=eyJtY3BTZXJ2ZXJzIjp7ImJyb3dzZXItdXNlLW1jcC1zZXJ2ZXIiOnsidXJsIjoiaHR0cDovL2xvY2FsaG9zdDo4MDAwL3NzZSJ9fX0=
+```
