@@ -144,7 +144,7 @@ The MCP configuration JSON should contain the following structure:
       "url": "http://localhost:8000/sse",
       "type":"sse",
       "icons": "🏠",
-      "autoApprove": ["all"],
+      "autoApprove": ["all"]
     }
   }
 }
