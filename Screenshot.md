@@ -12,3 +12,5 @@
 ![6f306e6c3877547d28ddc218a7ceff33](https://github.com/user-attachments/assets/2c3caefd-c55b-4931-a4ff-4f9dcdbdd865)
 ![45e171b9a5a0339dad8cfa977f2f5105](https://github.com/user-attachments/assets/0c5040cf-45ef-4457-a286-3e7f469c4c4b)
 ![c7254cb9fceaac0de8a0dd8c7649c451](https://github.com/user-attachments/assets/711d6d1d-15ef-480d-b0ff-8388ab849288)
+<img width="1200" height="800" alt="DeepChat-V3 light - brand" src="https://github.com/user-attachments/assets/6e932a65-78e0-4d2e-9654-ccc010f78bf7" />
+<img width="1200" height="800" alt="DeepChat-V3 dark - brand" src="https://github.com/user-attachments/assets/ea6ccf60-32af-4bc1-91cc-e72703bdc1ff" />
