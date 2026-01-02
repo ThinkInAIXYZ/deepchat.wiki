@@ -574,14 +574,13 @@ sequenceDiagram
         TCP-->>Loop: yield {type: 'response', data: {tool_call: 'end'}}
 
         TCP->>TCP: incrementToolCallCount()
+    end
 
-        alt 用户中断 或 工具调用达上限
-            TCP->>TCP: needContinueConversation = false
-            opt ToolCallCount >= MAX
-                TCP-->>Loop: yield {maximum_tool_calls_reached: true}
-            end
-            break
-        end
+    alt 用户中断
+        TCP->>TCP: needContinueConversation = false
+    else 工具调用达上限
+        TCP->>TCP: needContinueConversation = false
+        TCP-->>Loop: yield {maximum_tool_calls_reached: true}
     end
 
     TCP-->>Loop: return {toolCallCount, needContinueConversation}
@@ -785,9 +784,3 @@ class ContentBufferHandler {
 - **contentBufferHandler**: `src/main/presenter/agentPresenter/streaming/contentBufferHandler.ts`
 - **toolCallHandler**: `src/main/presenter/agentPresenter/loop/toolCallHandler.ts`
 
-## 📚 相关阅读
-
-- [整体架构概览](../ARCHITECTURE.md#agent-编排器层)
-- [工具系统详解](../architecture/tool-system.md)
-- [核心流程](../FLOWS.md#发送消息完整流程)
-- [会话管理详解](./session-management.md)
