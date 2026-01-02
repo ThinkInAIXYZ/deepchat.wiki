@@ -547,43 +547,43 @@ class ToolCallProcessor {
 
 ```mermaid
 sequenceDiagram
-    participant Loop as Agent Loop
-    participant TCP as toolCallProcessor
-    participant TP as ToolPresenter
-    participant EventBus as EventBus
+    participant L as Agent Loop
+    participant T as toolCallProcessor
+    participant P as ToolPresenter
+    participant E as EventBus
 
-    Loop->>TCP: process(toolCalls)
+    L->>T: process(toolCalls)
 
-    TCP->>TCP: 检查工具列表
+    T->>T: 检查工具列表
     loop 遍历每个 toolCall
-        TCP->>TP: callTool(toolCall)
-        TP->>TP: ToolMapper 路由
+        T->>P: callTool(toolCall)
+        P->>P: ToolMapper 路由
 
         alt MCP 工具
-            TP->>TP: mcpPresenter.callTool()
+            P->>P: mcpPresenter.callTool()
         else Agent 工具
-            TP->>TP: agentToolManager.callTool()
+            P->>P: agentToolManager.callTool()
         end
 
-        TP-->>TCP: toolResponse
+        P-->>T: toolResponse
 
-        TCP->>EventBus: send(tool_call running)
-        TCP->>EventBus: send(tool_call end)
+        T->>E: send(tool_call running)
+        T->>E: send(tool_call end)
 
-        TCP->>TCP: 添加 tool result 到上下文
-        TCP-->>Loop: yield tool_call end
+        T->>T: 添加 tool result 到上下文
+        T-->>L: return tool_call end
 
-        TCP->>TCP: incrementToolCallCount()
+        T->>T: incrementToolCallCount()
     end
 
     alt 用户中断
-        TCP->>TCP: needContinueConversation = false
+        T->>T: needContinueConversation = false
     else 工具调用达上限
-        TCP->>TCP: needContinueConversation = false
-        TCP-->>Loop: yield maximum_tool_calls_reached
+        T->>T: needContinueConversation = false
+        T-->>L: return maximum_tool_calls_reached
     end
 
-    TCP-->>Loop: return metadata
+    T-->>L: return metadata
 ```
 
 **文件位置**：`src/main/presenter/agentPresenter/loop/toolCallProcessor.ts`
