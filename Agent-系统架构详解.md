@@ -577,7 +577,7 @@ sequenceDiagram
         alt 用户中断
             TCP->>TCP: needContinueConversation = false
             break
-        ToolCallCount>=MAX
+        alt ToolCallCount >= MAX
             TCP->>TCP: needContinueConversation = false
             TCP-->>Loop: yield {maximum_tool_calls_reached: true}
             break
