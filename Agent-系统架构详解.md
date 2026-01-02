@@ -552,7 +552,7 @@ sequenceDiagram
     participant TP as ToolPresenter
     participant EventBus as EventBus
 
-    Loop->>TCP: process({toolCalls, eventId, ...})
+    Loop->>TCP: process(toolCalls)
 
     TCP->>TCP: 检查工具列表
     loop 遍历每个 toolCall
@@ -567,11 +567,11 @@ sequenceDiagram
 
         TP-->>TCP: toolResponse
 
-        TCP->>EventBus: send {tool_call: 'running', ...}
-        TCP->>EventBus: send {tool_call: 'end', toolResult}
+        TCP->>EventBus: send(tool_call running)
+        TCP->>EventBus: send(tool_call end)
 
         TCP->>TCP: 添加 tool result 到上下文
-        TCP-->>Loop: yield {type: 'response', data: {tool_call: 'end'}}
+        TCP-->>Loop: yield tool_call end
 
         TCP->>TCP: incrementToolCallCount()
     end
@@ -580,10 +580,10 @@ sequenceDiagram
         TCP->>TCP: needContinueConversation = false
     else 工具调用达上限
         TCP->>TCP: needContinueConversation = false
-        TCP-->>Loop: yield {maximum_tool_calls_reached: true}
+        TCP-->>Loop: yield maximum_tool_calls_reached
     end
 
-    TCP-->>Loop: return {toolCallCount, needContinueConversation}
+    TCP-->>Loop: return metadata
 ```
 
 **文件位置**：`src/main/presenter/agentPresenter/loop/toolCallProcessor.ts`
