@@ -247,7 +247,7 @@ flowchart TD
     LoopEvents --> EventToolEnd{tool_call_end}
     EventToolEnd --> IsACP{providerId == 'acp'?}
 
-    IsACP -->|是| SendACPResult[发送 tool_call: 'end' 事件<br/>ACP 已执行]}
+    IsACP -->|是| SendACPResult[发送 tool_call: 'end' 事件 ACP 已执行]}
     IsACP -->|否| PushToolCall[将工具调用加入 currentToolCalls]
     PushToolCall --> LoopEvents
 
