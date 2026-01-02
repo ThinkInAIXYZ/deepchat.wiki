@@ -1,3 +1,5 @@
+# Agent 系统架构详解
+
 本文档详细介绍 Agent 系统的设计和实现，包括 Agent Loop、流生成、事件处理和权限协调。
 
 ## 📋 核心组件概览
@@ -247,7 +249,7 @@ flowchart TD
     LoopEvents --> EventToolEnd{tool_call_end}
     EventToolEnd --> IsACP{providerId == 'acp'?}
 
-    IsACP -->|是| SendACPResult[发送 tool_call: 'end' 事件 ACP 已执行]}
+    IsACP -->|是| SendACPResult[发送 tool_call: end 事件<br/>ACP 已执行]
     IsACP -->|否| PushToolCall[将工具调用加入 currentToolCalls]
     PushToolCall --> LoopEvents
 
