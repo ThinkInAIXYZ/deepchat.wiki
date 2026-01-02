@@ -4,43 +4,43 @@
 
 ## 📋 核心组件概览
 
-| 组件 | 文件位置 | 行数 | 职责 |
-|------|---------|------|------|
-| **AgentPresenter** | `src/main/presenter/agentPresenter/index.ts` | 472 | Agent 编排主入口，实现 IAgentPresenter 接口 |
-| **agentLoopHandler** | `src/main/presenter/agentPresenter/loop/agentLoopHandler.ts` | 670 | Agent Loop 主循环（while 循环） |
-| **streamGenerationHandler** | `src/main/presenter/agentPresenter/streaming/streamGenerationHandler.ts` | 645 | 流生成协调，准备上下文、启动 Loop |
-| **loopOrchestrator** | `src/main/presenter/agentPresenter/loop/loopOrchestrator.ts` | ~30 | Loop 状态管理器 |
-| **toolCallProcessor** | `src/main/presenter/agentPresenter/loop/toolCallProcessor.ts` | 445 | 工具调用执行和结果处理 |
-| **llmEventHandler** | `src/main/presenter/agentPresenter/streaming/llmEventHandler.ts` | ~400 | 标准化 LLM 事件 |
-| **permissionHandler** | `src/main/presenter/agentPresenter/permission/permissionHandler.ts` | ~600 | 权限请求响应协调 |
-| **messageBuilder** | `src/main/presenter/agentPresenter/message/messageBuilder.ts` | ~285 | 提示词构建 |
-| **contentBufferHandler** | `src/main/presenter/agentPresenter/streaming/contentBufferHandler.ts` | ~200 | 流式内容缓冲优化 |
-| **toolCallHandler** | `src/main/presenter/agentPresenter/loop/toolCallHandler.ts` | ~500 | 工具调用 UI 块管理 |
+| 组件 | 文件位置 | 职责 |
+|------|---------|------|
+| **AgentPresenter** | `src/main/presenter/agentPresenter/index.ts` | Agent 编排主入口，实现 IAgentPresenter 接口 |
+| **agentLoopHandler** | `src/main/presenter/agentPresenter/loop/agentLoopHandler.ts` | Agent Loop 主循环（while 循环） |
+| **streamGenerationHandler** | `src/main/presenter/agentPresenter/streaming/streamGenerationHandler.ts` | 流生成协调，准备上下文、启动 Loop |
+| **loopOrchestrator** | `src/main/presenter/agentPresenter/loop/loopOrchestrator.ts` | Loop 状态管理器 |
+| **toolCallProcessor** | `src/main/presenter/agentPresenter/loop/toolCallProcessor.ts` | 工具调用执行和结果处理 |
+| **llmEventHandler** | `src/main/presenter/agentPresenter/streaming/llmEventHandler.ts` | 标准化 LLM 事件 |
+| **permissionHandler** | `src/main/presenter/agentPresenter/permission/permissionHandler.ts` | 权限请求响应协调 |
+| **messageBuilder** | `src/main/presenter/agentPresenter/message/messageBuilder.ts` | 提示词构建 |
+| **contentBufferHandler** | `src/main/presenter/agentPresenter/streaming/contentBufferHandler.ts` | 流式内容缓冲优化 |
+| **toolCallHandler** | `src/main/presenter/agentPresenter/loop/toolCallHandler.ts` | 工具调用 UI 块管理 |
 
 ## 🏗️ 架构关系
 
 ```mermaid
 graph TB
     subgraph "AgentPresenter 主入口"
-        AgentP[AgentPresenter<br/>472行]
+        AgentP[AgentPresenter]
     end
 
     subgraph "Agent Loop 执行层"
-        StreamGen[streamGenerationHandler<br/>645行]
-        AgentLoop[agentLoopHandler<br/>670行]
+        StreamGen[streamGenerationHandler]
+        AgentLoop[agentLoopHandler]
         LoopOrch[loopOrchestrator]
-        ToolCallProc[toolCallProcessor<br/>445行]
+        ToolCallProc[toolCallProcessor]
     end
 
     subgraph "事件处理层"
-        LLMEvent[llmEventHandler<br/>~400行]
-        ToolCall[toolCallHandler<br/>~500行]
-        BufHandler[contentBufferHandler<br/>~200行]
+        LLMEvent[llmEventHandler]
+        ToolCall[toolCallHandler]
+        BufHandler[contentBufferHandler]
     end
 
     subgraph "辅助组件"
-        MessageBuilder[messageBuilder<br/>~285行]
-        PermHandler[permissionHandler<br/>~600行]
+        MessageBuilder[messageBuilder]
+        PermHandler[permissionHandler]
         Utility[utilityHandler]
     end
 
@@ -574,12 +574,12 @@ sequenceDiagram
         TCP-->>Loop: yield {type: 'response', data: {tool_call: 'end'}}
 
         TCP->>TCP: incrementToolCallCount()
-        alt 用户中断
+
+        alt 用户中断 或 工具调用达上限
             TCP->>TCP: needContinueConversation = false
-            break
-        alt ToolCallCount >= MAX
-            TCP->>TCP: needContinueConversation = false
-            TCP-->>Loop: yield {maximum_tool_calls_reached: true}
+            opt ToolCallCount >= MAX
+                TCP-->>Loop: yield {maximum_tool_calls_reached: true}
+            end
             break
         end
     end
