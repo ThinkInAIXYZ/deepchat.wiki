@@ -11,7 +11,9 @@
 ✅ **持续进化**：我们倾听用户反馈，不断迭代更新，为你带来更卓越的 AI 对话体验。
 
 💬 反馈有礼：欢迎提交你的宝贵建议，加入 VIP 用户社群，与我们一同塑造 DeepChat 的未来！
-<img width="400px" src="https://github.com/user-attachments/assets/cd209c13-a71d-49f7-a313-6417ebbd2a61"/>
+
+<img width="400px" src="https://github.com/user-attachments/assets/79f9f3b0-6b8d-4d26-a487-511d3352efb5"/>
+
 
 🎮 加入 Discord 社区：[https://discord.gg/6RBatENX](https://discord.gg/6RBatENX)
 
