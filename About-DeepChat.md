@@ -12,8 +12,7 @@
 
 💬 反馈有礼：欢迎提交你的宝贵建议，加入 VIP 用户社群，与我们一同塑造 DeepChat 的未来！
 
-<img width="400px" src="https://github.com/user-attachments/assets/b6c0b87b-83f5-4c43-8bb0-db6a7271414d"/>
-
+<img width="400px" src="https://github.com/user-attachments/assets/3d88103f-eaba-4036-b026-4e1bf1934626"/>
 
 🎮 加入 Discord 社区：[https://discord.gg/6RBatENX](https://discord.gg/6RBatENX)
 
